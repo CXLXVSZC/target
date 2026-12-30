@@ -1,0 +1,19 @@
+# Build directories & artifacts
+build/
+cmake-build-*/
+*.o
+*.d
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+*.cyclo
+
+# IDE & CubeMX local files
+.idea/
+.vscode/
+.mxproject
+*.user
